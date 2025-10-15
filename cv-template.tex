@@ -1,0 +1,48 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template
+% By Claud D. Park <posquit0.bj@gmail.com>
+% Modified for testing by Cursor AI
+
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% Configure page margins with geometry
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Specify the location of the included fonts
+\fontdir[fonts/]
+
+% Color for highlights
+\colorlet{awesome}{awesome-emerald}
+
+% Personal Data
+\name{John}{Doe}
+\position{Software Engineer{\enskip\cdotp\enskip}AI Specialist}
+\address{123 Tech Street, Silicon Valley, CA 94000}
+
+\mobile{(+1) 123-456-7890}
+\email{john.doe@example.com}
+\homepage{www.johndoe.com}
+\github{johndoe}
+\linkedin{johndoe}
+
+% Start document
+\begin{document}
+
+% Print the header
+\makecvheader
+
+% Print the footer
+\makecvfooter
+  {John Doe}
+  {Curriculum Vitae}
+  {\thepage}
+
+%-------------------------------------------------------------------------------
+%  CV/RESUME CONTENT
+%  Each section is imported separately, open another file called sections/*.tex to know what
+%  to include in each section
+%-------------------------------------------------------------------------------
+\input{sections/summary.tex}
+
+\end{document}

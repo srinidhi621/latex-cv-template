@@ -1,0 +1,40 @@
+# Python dependencies
+markdown>=3.4.0
+pyyaml>=6.0.0
+
+# Note: The following are system-level dependencies that need to be installed separately:
+
+# 1. TeX Distribution (macOS)
+# brew install --cask basictex
+
+# 2. Required Fonts (macOS)
+# brew install --cask font-inter
+# brew install --cask font-source-sans-3
+# brew install --cask font-roboto
+# brew install --cask font-fontawesome
+
+# 3. LaTeX Packages (via tlmgr)
+# sudo tlmgr update --self
+# sudo tlmgr install \
+#     fontawesome6 \
+#     roboto \
+#     sourcesanspro \
+#     collection-fontsrecommended \
+#     enumitem \
+#     ragged2e \
+#     ifmtarg \
+#     xifthen \
+#     etoolbox \
+#     setspace \
+#     xstring \
+#     fontspec \
+#     unicode-math \
+#     ucharcat \
+#     tcolorbox \
+#     parskip \
+#     pgf \
+#     environ \
+#     trimspaces \
+#     hyperref \
+#     url \
+#     tikzfill
